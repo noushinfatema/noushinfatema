@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="ReLoop: Reuse · Resell · Repeat — a trusted pre-owned marketplace">
+<title>ReLoop: Reuse · Resell · Repeat — a trusted pre-owned marketplace</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#2DD4BF"/><stop offset="0.55" stop-color="#A78BFA"/><stop offset="1" stop-color="#FBBF24"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="360" rx="18" fill="#0D1526"/>
+
+<rect x="0" y="0" width="1200" height="360" fill="#13203A" opacity="0.55"/>
+<rect x="24" y="24" width="1152" height="312" rx="18" fill="#16233F" stroke="#26365C"/>
+<text x="56" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#EDF2FF">ReLoop</text>
+<text x="56" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#2DD4BF">Reuse · Resell · Repeat — a trusted pre-owned marketplace</text>
+<text x="56" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" fill="#A9BBD8">Verified sellers, moderated listings and secure payments —</text><text x="56" y="177" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" fill="#A9BBD8">a calmer, safer alternative to chaotic social-media buy/sell groups.</text>
+<text x="56" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#A9BBD8">BUILT WITH</text>
+<rect x="56" y="292" width="106" height="32" rx="16" fill="#123B3F"/><text x="109" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#2DD4BF">Next.js 16</text><rect x="172" y="292" width="79" height="32" rx="16" fill="#123B3F"/><text x="211" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#2DD4BF">Express</text><rect x="261" y="292" width="79" height="32" rx="16" fill="#123B3F"/><text x="300" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#2DD4BF">MongoDB</text><rect x="350" y="292" width="115" height="32" rx="16" fill="#123B3F"/><text x="407" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#2DD4BF">Better Auth</text><rect x="475" y="292" width="70" height="32" rx="16" fill="#123B3F"/><text x="510" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#2DD4BF">Stripe</text><rect x="555" y="292" width="70" height="32" rx="16" fill="#123B3F"/><text x="590" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#2DD4BF">Gemini</text>
+<g>
+<g fill="none" stroke="#2DD4BF" stroke-width="5" stroke-linecap="round">
+<path d="M 965 105 A 62 62 0 0 1 1042 150"><animateTransform attributeName="transform" type="rotate" values="0 985 145;360 985 145" dur="7s" repeatCount="indefinite"/></path>
+<path d="M 1005 185 A 62 62 0 0 1 928 140"><animateTransform attributeName="transform" type="rotate" values="0 985 145;360 985 145" dur="7s" repeatCount="indefinite"/></path>
+</g>
+<polygon points="1046,132 1058,158 1028,156" fill="#2DD4BF"/>
+<polygon points="924,158 912,132 942,134" fill="#2DD4BF"/>
+<text x="985" y="137" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="800" fill="#EDF2FF">ReLoop</text>
+<text x="985" y="163" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#A9BBD8">reuse · resell</text>
+<g font-family="Segoe UI, Arial, sans-serif"><rect x="858" y="238" width="118" height="62" rx="10" fill="#0D1526" stroke="#26365C"/><text x="917" y="264" text-anchor="middle" font-size="13" font-weight="700" fill="#2DD4BF">VERIFIED</text><text x="917" y="285" text-anchor="middle" font-size="12" fill="#A9BBD8">sellers</text></g>
+<g font-family="Segoe UI, Arial, sans-serif"><rect x="992" y="238" width="118" height="62" rx="10" fill="#0D1526" stroke="#26365C"/><text x="1051" y="264" text-anchor="middle" font-size="13" font-weight="700" fill="#A78BFA">STRIPE</text><text x="1051" y="285" text-anchor="middle" font-size="12" fill="#A9BBD8">secure pay</text></g>
+</g>
+
+</svg>

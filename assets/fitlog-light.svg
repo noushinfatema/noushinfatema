@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="FitLog: Your gym companion">
+<title>FitLog: Your gym companion</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0E7C86"/><stop offset="0.55" stop-color="#6D28D9"/><stop offset="1" stop-color="#F59E0B"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="360" rx="18" fill="#FFFFFF"/>
+
+<rect x="0" y="0" width="1200" height="360" fill="#EEF6FF" opacity="0.55"/>
+<rect x="24" y="24" width="1152" height="312" rx="18" fill="#F4F8FE" stroke="#D8E4F5"/>
+<text x="56" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#16233F">FitLog</text>
+<text x="56" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0E7C86">Your gym companion</text>
+<text x="56" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" fill="#4B5B7A">Browse workouts, build today's plan, and track duration,</text><text x="56" y="177" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" fill="#4B5B7A">calories and progress — dark, focused, instant.</text>
+<text x="56" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#4B5B7A">BUILT WITH</text>
+<rect x="56" y="292" width="79" height="32" rx="16" fill="#E0F2F1"/><text x="95" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">Next.js</text><rect x="145" y="292" width="106" height="32" rx="16" fill="#E0F2F1"/><text x="198" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">TypeScript</text><rect x="261" y="292" width="124" height="32" rx="16" fill="#E0F2F1"/><text x="323" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">Tailwind CSS</text><rect x="395" y="292" width="133" height="32" rx="16" fill="#E0F2F1"/><text x="461" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">React Context</text>
+<g>
+<rect x="828" y="78" width="312" height="180" rx="14" fill="#FFFFFF" stroke="#D8E4F5"/>
+<polyline points="848,170 908,170 938,110 968,225 998,170 1122,170" fill="none" stroke="#0E7C86" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<animate attributeName="opacity" values="1;0.55;1" dur="1.6s" repeatCount="indefinite"/></polyline>
+<g font-family="Segoe UI, Arial, sans-serif"><rect x="852" y="96" width="150" height="32" rx="16" fill="#E0F2F1"/><text x="927" y="117" text-anchor="middle" font-size="13" font-weight="700" fill="#0E7C86">12 EXERCISES</text></g>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700"><text x="852" y="282" fill="#0E7C86">PLAN</text><text x="930" y="282" fill="#6D28D9">TRACK</text><text x="1022" y="282" fill="#0E7C86">DONE ✓</text></g>
+</g>
+
+</svg>

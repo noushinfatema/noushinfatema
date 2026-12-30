@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Bazar Dor — Grocery Market Prices: Everyday market prices, at a glance">
+<title>Bazar Dor — Grocery Market Prices: Everyday market prices, at a glance</title>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0E7C86"/><stop offset="0.55" stop-color="#6D28D9"/><stop offset="1" stop-color="#F59E0B"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="360" rx="18" fill="#FFFFFF"/>
+
+<rect x="0" y="0" width="1200" height="360" fill="#EEF6FF" opacity="0.55"/>
+<rect x="24" y="24" width="1152" height="312" rx="18" fill="#F4F8FE" stroke="#D8E4F5"/>
+<text x="56" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800" fill="#16233F">Bazar Dor — Grocery Market Prices</text>
+<text x="56" y="116" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0E7C86">Everyday market prices, at a glance</text>
+<text x="56" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" fill="#4B5B7A">Daily prices for essentials across local bazaars — compare</text><text x="56" y="177" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" fill="#4B5B7A">min / max / average and track what rose or fell today.</text>
+<text x="56" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#4B5B7A">BUILT WITH</text>
+<rect x="56" y="292" width="79" height="32" rx="16" fill="#E0F2F1"/><text x="95" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">Next.js</text><rect x="145" y="292" width="106" height="32" rx="16" fill="#E0F2F1"/><text x="198" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">TypeScript</text><rect x="261" y="292" width="79" height="32" rx="16" fill="#E0F2F1"/><text x="300" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">MongoDB</text><rect x="350" y="292" width="115" height="32" rx="16" fill="#E0F2F1"/><text x="407" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">Better Auth</text><rect x="475" y="292" width="79" height="32" rx="16" fill="#E0F2F1"/><text x="514" y="313" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">DaisyUI</text>
+<g>
+<rect x="838" y="78" width="302" height="180" rx="14" fill="#FFFFFF" stroke="#D8E4F5"/>
+<g stroke="#D8E4F5"><line x1="858" y1="120" x2="1120" y2="120"/><line x1="858" y1="165" x2="1120" y2="165"/><line x1="858" y1="210" x2="1120" y2="210"/></g>
+<polyline points="858,230 898,205 938,218 978,178 1018,188 1058,150 1098,160" fill="none" stroke="#0E7C86" stroke-width="4" stroke-linejoin="round"/>
+<g fill="#F59E0B"><circle cx="1058" cy="150" r="7"><animate attributeName="r" values="7;10;7" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="1098" cy="160" r="7"/></g>
+<g font-family="Segoe UI, Arial, sans-serif"><rect x="886" y="92" width="206" height="34" rx="17" fill="#E0F2F1"/><text x="989" y="114" text-anchor="middle" font-size="14" font-weight="700" fill="#0E7C86">LIVE · TODAY'S PRICES</text></g>
+<text x="855" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">▼ rice</text>
+<text x="945" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#6D28D9">▲ oil</text>
+<text x="1025" y="282" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0E7C86">● bazaar-wise</text>
+</g>
+
+</svg>
