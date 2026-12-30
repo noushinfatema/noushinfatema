@@ -249,12 +249,6 @@ A modern, dark-themed gym companion: explore a workout library by muscle group, 
 
 <br>
 
-## Education
-
-**B.Sc. in Computer Science and Engineering** — International Islamic University Chittagong
-
-<br>
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7C86,100:6D28D9&height=110&section=footer" width="100%" alt="">
