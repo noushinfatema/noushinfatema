@@ -9,7 +9,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=Full-Stack+Developer++Methodology-Focused+Researcher;Audio+Deepfake+Detection+%C2%B7+XAI+%C2%B7+Transparency;Exploring+Cybersecurity%2C+one+day+at+a+time;Learning+every+day+to+be+better+than+yesterday">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=0E7C86&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%2F+Methodology-Focused+Researcher;Audio+Deepfake+Detection+%C2%B7+XAI+%C2%B7+Transparency;Exploring+Cybersecurity%2C+one+day+at+a+time;Learning+every+day+to+be+better+than+yesterday" alt="Full-Stack Developer and methodology-focused researcher. Audio deepfake detection, XAI and transparency. Exploring cybersecurity. Learning every day to be better than yesterday.">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=0E7C86&center=true&vCenter=true&width=620&lines=Full-Stack+Developer,+%2F+Methodology-Focused+Researcher;Audio+Deepfake+Detection+%C2%B7+XAI+%C2%B7+Transparency;Exploring+Cybersecurity%2C+one+day+at+a+time;Learning+every+day+to+be+better+than+yesterday" alt="Full-Stack Developer and methodology-focused researcher. Audio deepfake detection, XAI and transparency. Exploring cybersecurity">
 </picture>
 
 <br><br>
@@ -238,14 +238,14 @@ A modern, dark-themed gym companion: explore a workout library by muscle group, 
 </tr>
 </table>
 
-<br>
+<!-- <br>
 
 ## Certifications
 
 - **Introduction to Cybersecurity** — Cisco
 - **Cybersecurity Essentials** — Cisco, organized by UIU
 
-<sub>Certificates available on my <a href="https://www.linkedin.com/in/noushin-fatema/">LinkedIn</a>.</sub>
+<sub>Certificates available on my <a href="https://www.linkedin.com/in/noushin-fatema/">LinkedIn</a>.</sub> -->
 
 <br>
 
@@ -253,6 +253,6 @@ A modern, dark-themed gym companion: explore a workout library by muscle group, 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7C86,100:6D28D9&height=110&section=footer" width="100%" alt="">
 
-<sub>Learning every day to be better than yesterday — let's talk, collaborate, and contribute to society together.</sub>
+<sub> let's talk, collaborate, and contribute to society together.</sub>
 
 </div>
