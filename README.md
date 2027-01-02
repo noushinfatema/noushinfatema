@@ -8,7 +8,7 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%2F+Methodology-Focused+Researcher;Audio+Deepfake+Detection+%C2%B7+XAI+%C2%B7+Transparency;Exploring+Cybersecurity%2C+one+day+at+a+time;Learning+every+day+to+be+better+than+yesterday">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=2DD4BF&center=true&vCenter=true&width=620&lines=Full-Stack+Developer++Methodology-Focused+Researcher;Audio+Deepfake+Detection+%C2%B7+XAI+%C2%B7+Transparency;Exploring+Cybersecurity%2C+one+day+at+a+time;Learning+every+day+to+be+better+than+yesterday">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1200&color=0E7C86&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+%2F+Methodology-Focused+Researcher;Audio+Deepfake+Detection+%C2%B7+XAI+%C2%B7+Transparency;Exploring+Cybersecurity%2C+one+day+at+a+time;Learning+every+day+to+be+better+than+yesterday" alt="Full-Stack Developer and methodology-focused researcher. Audio deepfake detection, XAI and transparency. Exploring cybersecurity. Learning every day to be better than yesterday.">
 </picture>
 
